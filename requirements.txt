@@ -1,0 +1,7 @@
+nuscenes-devkit>=1.2.0
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+pyquaternion>=0.9.9
+torch>=2.1
+torchvision>=0.16
